@@ -1,5 +1,7 @@
 # CS 411 Assignment 2
 
+DUE February 26, at 11:59pm.
+
 ## Topological Sorting Using DFS
 
 ## What You Need to Do
